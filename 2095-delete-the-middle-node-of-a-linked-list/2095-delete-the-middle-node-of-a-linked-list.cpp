@@ -12,7 +12,7 @@ class Solution {
 public:
     ListNode* deleteMiddle(ListNode* head) {
         if(head->next == nullptr)
-        {            
+        {                        
             return nullptr;
             
         }
