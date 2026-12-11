@@ -27,8 +27,7 @@ public:
         }
         ListNode*temp = slow->next;
         prev->next = temp;
-        delete slow;
-        slow = temp;
+        delete slow;        
         return head;
         
     }
