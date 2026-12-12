@@ -102,6 +102,7 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 ## Bit Manipulation
@@ -115,6 +116,7 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0075-sort-colors](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0075-sort-colors/) | Medium |
+| [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
@@ -187,6 +189,11 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 <!---LeetCode Topics End-->
