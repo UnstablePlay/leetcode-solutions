@@ -28,15 +28,13 @@ public:
             curr->next = prev;
             prev = curr;
             curr = next;            
-        }
-        bool compare = false;
+        }        
         while(prev!=nullptr)
         {
-            if(prev->val == temp->val) compare = true;
-            else return false;
+            if(prev->val != temp->val) return false;            
             prev = prev->next;
             temp = temp->next; 
         }
-        return compare;
+        return true;
     }
 };
