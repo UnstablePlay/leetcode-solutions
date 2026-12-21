@@ -40,6 +40,7 @@ This repository contains all my leetcode questions
 | [0804-unique-morse-code-words](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0804-unique-morse-code-words/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
@@ -225,6 +226,7 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
