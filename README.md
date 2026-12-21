@@ -43,6 +43,7 @@ This repository contains all my leetcode questions
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
+| [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ This repository contains all my leetcode questions
 | [0059-spiral-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0258-add-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,6 +225,7 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
