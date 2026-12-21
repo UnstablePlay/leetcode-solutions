@@ -49,6 +49,7 @@ This repository contains all my leetcode questions
 | [0001-two-sum](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0054-spiral-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -151,6 +152,7 @@ This repository contains all my leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
@@ -162,6 +164,7 @@ This repository contains all my leetcode questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0258-add-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
 ## Number Theory
