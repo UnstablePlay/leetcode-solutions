@@ -68,6 +68,7 @@ This repository contains all my leetcode questions
 | [0496-next-greater-element-i](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0500-keyboard-row/) | Easy |
 | [0645-set-mismatch](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0645-set-mismatch/) | Easy |
+| [0682-baseball-game](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
@@ -168,6 +169,7 @@ This repository contains all my leetcode questions
 | [0054-spiral-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0258-add-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
+| [0682-baseball-game](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Number Theory
@@ -226,6 +228,7 @@ This repository contains all my leetcode questions
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [0682-baseball-game](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
