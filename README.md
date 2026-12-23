@@ -41,6 +41,7 @@ This repository contains all my leetcode questions
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
+| [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
@@ -76,6 +77,7 @@ This repository contains all my leetcode questions
 | [1046-last-stone-weight](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1051-height-checker](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1051-height-checker/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
+| [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
@@ -230,6 +232,7 @@ This repository contains all my leetcode questions
 | [0496-next-greater-element-i](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
+| [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
