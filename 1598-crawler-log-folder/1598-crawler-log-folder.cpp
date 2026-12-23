@@ -1,7 +1,6 @@
 class Solution {
 public:
-    int minOperations(vector<string>& logs) {
-       stack<string>st;
+    int minOperations(vector<string>& logs) {       
        int n = logs.size();
        int count =0;
        for(int i=0;i<n;i++)
@@ -9,13 +8,11 @@ public:
         if(logs[i] == "./") continue;
         else if (logs[i] == "../")
         {
-            if(count == 0) continue;
-            st.pop();
+            if(count == 0) continue;            
             count--;
         }
         else
-        {
-            st.push(logs[i]);
+        {            
             count++;
         }
         
