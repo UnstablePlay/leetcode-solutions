@@ -27,6 +27,7 @@ This repository contains all my leetcode questions
 | [1189-maximum-number-of-balloons](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
+| [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +85,7 @@ This repository contains all my leetcode questions
 | [1748-sum-of-unique-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
+| [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,6 +102,7 @@ This repository contains all my leetcode questions
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
+| [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
