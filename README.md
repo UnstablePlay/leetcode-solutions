@@ -45,6 +45,7 @@ This repository contains all my leetcode questions
 | [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Array
@@ -146,6 +147,7 @@ This repository contains all my leetcode questions
 | [0844-backspace-string-compare](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -237,6 +239,7 @@ This repository contains all my leetcode questions
 | [0844-backspace-string-compare](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
