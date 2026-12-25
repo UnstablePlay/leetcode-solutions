@@ -47,6 +47,7 @@ This repository contains all my leetcode questions
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -178,6 +179,7 @@ This repository contains all my leetcode questions
 | [0682-baseball-game](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -240,6 +242,7 @@ This repository contains all my leetcode questions
 | [1544-make-the-string-great](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
