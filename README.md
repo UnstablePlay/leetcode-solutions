@@ -29,6 +29,7 @@ This repository contains all my leetcode questions
 | [1748-sum-of-unique-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@ This repository contains all my leetcode questions
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,7 @@ This repository contains all my leetcode questions
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,6 +189,7 @@ This repository contains all my leetcode questions
 | [0867-transpose-matrix](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3174-clear-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
