@@ -49,6 +49,7 @@ This repository contains all my leetcode questions
 | [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1859-sorting-the-sentence/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
@@ -86,6 +87,7 @@ This repository contains all my leetcode questions
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1598-crawler-log-folder](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2418-sort-the-people](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3731-find-missing-elements](https://github.com/UnstablePlay/leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
@@ -156,6 +158,7 @@ This repository contains all my leetcode questions
 | [0844-backspace-string-compare](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/UnstablePlay/leetcode-solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Binary Search
