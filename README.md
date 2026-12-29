@@ -40,6 +40,7 @@ This repository contains all my leetcode questions
 | [0383-ransom-note](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0500-keyboard-row](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0500-keyboard-row/) | Easy |
+| [0520-detect-capital](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0771-jewels-and-stones](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0844-backspace-string-compare](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
