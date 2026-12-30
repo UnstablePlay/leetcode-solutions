@@ -125,6 +125,7 @@ This repository contains all my leetcode questions
 | [0258-add-digits](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
 | [0326-power-of-three](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
+| [0367-valid-perfect-square](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [1037-valid-boomerang](https://github.com/UnstablePlay/leetcode-solutions/tree/main/1037-valid-boomerang/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -170,6 +171,7 @@ This repository contains all my leetcode questions
 | [0240-search-a-2d-matrix-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0367-valid-perfect-square](https://github.com/UnstablePlay/leetcode-solutions/tree/main/0367-valid-perfect-square/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
